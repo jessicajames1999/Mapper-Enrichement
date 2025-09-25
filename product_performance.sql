@@ -5,7 +5,7 @@ SELECT
   Category as product_category,
   Subcategory as product_subcategory,
   Color as product_color,
-  `Standard Cost` as standard_cost,
+  `Standard Cost` as s_cost,
   
   CASE 
     WHEN `Standard Cost` >= 2000 THEN 'Premium'
